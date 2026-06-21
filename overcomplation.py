@@ -1,0 +1,9 @@
+def helloloop3():
+    def helloloop2():
+        def helloloop1():
+            def hello():
+                print("hello,world")
+            hello()
+        helloloop1()
+    helloloop2()
+helloloop3()
